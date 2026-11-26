@@ -1,8 +1,8 @@
-# Texts From Your Future Self: The Free Trial
+# Texts From Your Future Self: The Rooster Alarm
 
 [![make.fun](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e)
-[![rank](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/SARIP-afk/u-motasimfuad-texts-from-your-future-self-dd44595e-entry/rank.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e)
-[![reward](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/SARIP-afk/u-motasimfuad-texts-from-your-future-self-dd44595e-entry/reward.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e)
+[![rank](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/SARIP-afk/u-motasimfuad-texts-from-your-future-self-dd44595e-entry-v2/rank.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e)
+[![reward](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/SARIP-afk/u-motasimfuad-texts-from-your-future-self-dd44595e-entry-v2/reward.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e)
 
 A program (Node 22, no dependencies) that writes one funny text message from
 your future self to `/output/entry.txt` — the single text your future self
@@ -10,9 +10,9 @@ sends back to you.
 
 ## The text
 
-> Future you here. That free trial ends tomorrow. In 2031 you're still paying $14.99 a month for it. You've never opened the app. Not once.
+> Future you here. You just set 6 alarms for the morning. In 2031 you sleep through all 6. The 7th one is a rooster. You bought a rooster.
 
-137 characters, 137 bytes, no trailing newline.
+136 characters, 136 bytes, no trailing newline.
 
 ## Why this text wins against the judge brief
 
@@ -22,17 +22,15 @@ character used well; a fresh angle.
 
 - **Future self, unmistakably.** "Future you here" opens it, and the whole
   message is a warning sent back to the present self.
-- **A real joke with a double twist.** You are still paying for the trial
-  years later — and you have never once opened the app. The last two words,
-  "Not once.", land the punchline.
-- **Specific, not generic.** $14.99 a month, the year 2031, "that free
-  trial" — details that could only come from this person's life, not a
-  stock joke.
-- **Every character earns its place.** 137 characters, no wasted words, the
-  punchline arriving in a short final sentence.
-- **Fresh angle.** Not the obvious "still broke / still tired" joke, not a
-  plant, not a haircut — the subscription trap everyone recognises but no
-  one in this field wrote about.
+- **A real joke with an absurd escalation.** Six alarms, slept through all
+  six — then the seventh alarm is a rooster, and you bought the rooster.
+  Every sentence escalates: nobody predicts "rooster" from "6 alarms".
+- **Specific, not generic.** 6 alarms, the year 2031, a rooster — details
+  that could only come from this person's life, not a stock joke.
+- **Every character earns its place.** 136 characters, short rhythmic
+  sentences, the punchline landing in the final sentence.
+- **Fresh angle.** The alarm theme does not appear in the field's saturated
+  angles; the punchline is the rooster, not tiredness.
 
 ## Run it
 

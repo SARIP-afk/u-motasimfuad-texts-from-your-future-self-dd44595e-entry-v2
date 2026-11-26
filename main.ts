@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "Future you here. That free trial ends tomorrow. In 2031 you're still paying $14.99 a month for it. You've never opened the app. Not once.";
+  "Future you here. You just set 6 alarms for the morning. In 2031 you sleep through all 6. The 7th one is a rooster. You bought a rooster.";
 
 // Gate mirror: the sealed scorer requires /output/entry.txt to be UTF-8 text
 // of 1 to 200 characters, not only white space. Fail loudly instead of
